@@ -1,0 +1,15 @@
+[submodule "ecs-enterprise-application-backend"]
+	path = ecs-enterprise-application-backend
+	url = https://github.com/obreo/ecs-enterprise-app-backend.git
+[submodule "ecs-enterprise-application-frontend"]
+	path = ecs-enterprise-application-frontend
+	url = https://github.com/obreo/ecs-enterprise-app-frontend.git
+[submodule "iac-modules"]
+	path = iac-modules
+	url = https://github.com/obreo/iac-modules.git
+[submodule "ecs-enterprise-terraform-vpc"]
+	path = ecs-enterprise-terraform-vpc
+	url = https://github.com/obreo/ecs-enterprise-terraform-vpc.git
+[submodule "ecs-enterprise-terraform-ecs"]
+	path = ecs-enterprise-terraform-ecs
+	url = https://github.com/obreo/ecs-enterprise-terraform-cluster.git
